@@ -13,7 +13,7 @@ def factorial(n):
     """Return n! for a non-negative integer n (0! = 1)."""
     _validate(n)
     result = 1
-    for i in range(2, n + 1):
+    for i in range(2, n):
         result *= i
     return result
 
