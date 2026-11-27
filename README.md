@@ -1,5 +1,7 @@
 # Factorial app with CI (GitHub Actions)
 
+[![Tests](https://github.com/skadi-bloodyhoney/factorial-ci/actions/workflows/tests.yml/badge.svg)](https://github.com/skadi-bloodyhoney/factorial-ci/actions/workflows/tests.yml)
+
 Застосунок для обчислення факторіала числа з автоматичним запуском тестів при кожному push.
 
 ## Структура
